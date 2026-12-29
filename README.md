@@ -13,3 +13,5 @@ Model 3: mass ~ bill depth
 Model 4: mass ~ flipper length + species
 Model comparison (LOO)
 Conclusion
+
+Dataset available: penguins.csv
